@@ -1,20 +1,20 @@
 {
-  "name": "asyncio_gevent",
-  "package": "asyncio-gevent",
-  "version": "1.0.0",
-  "title": "مكتبة asyncio_gevent — مكتبة asyncio_gevent للغة APL للغة APL",
-  "description": "مكتبة asyncio_gevent للغة APL. كلمات عربية للغة APL تلف حزمة asyncio_gevent.",
-  "entry": "asyncio_gevent_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "asyncio-gevent"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "asyncio_gevent"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-asyncio_gevent"
+ "name": "asyncio_gevent",
+ "package": "asyncio-gevent",
+ "version": "1.0.0",
+ "title": "مكتبة asyncio_gevent للغة APL",
+ "description": "مكتبة asyncio_gevent للغة APL. كلمات عربية للغة APL تلف حزمة asyncio_gevent.",
+ "entry": "asyncio_gevent_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "asyncio-gevent"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "asyncio_gevent"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-asyncio_gevent"
 }
